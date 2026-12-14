@@ -1,0 +1,39 @@
+[project]
+name = "maintagent"
+version = "0.1.0"
+description = "Offline multi-agent maintenance assistant that learns any equipment manual: guided troubleshooting, verified citations, fleet analytics and readiness planning."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "python-multipart>=0.0.9",
+    "pydantic>=2.7",
+    "httpx>=0.27",
+    "pymupdf>=1.24",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "networkx>=3.3",
+    "rapidfuzz>=3.9",
+    "langgraph>=0.2",
+    "streamlit>=1.38",
+    "pandas>=2.2",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["maintagent"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
