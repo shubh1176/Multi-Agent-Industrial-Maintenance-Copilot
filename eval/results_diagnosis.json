@@ -1,0 +1,33 @@
+{
+  "faults": 136,
+  "manuals": [
+    "ARMY TM 9-6115-672-14",
+    "TM 1-4920-446-13&P \u2014 TM 1-4920-446-13&P TECHNICAL MANUAL AVI",
+    "TM 9-2320-273-20",
+    "TM 9-6115-671-14"
+  ],
+  "manual": {
+    "cases": 915,
+    "accuracy": 0.995,
+    "escalated": 0.005,
+    "mean_checks_agent": 5.27,
+    "mean_checks_manual_order": 5.26,
+    "mean_checks_listed": 9.53
+  },
+  "learned": {
+    "cases": 915,
+    "accuracy": 1,
+    "escalated": 0,
+    "mean_checks_agent": 2.87,
+    "mean_checks_manual_order": 5.26,
+    "mean_checks_listed": 9.53
+  },
+  "noisy": {
+    "cases": 915,
+    "accuracy": 0.63,
+    "escalated": 0.044,
+    "mean_checks_agent": 3.98,
+    "mean_checks_manual_order": 5.26,
+    "mean_checks_listed": 9.53
+  }
+}
